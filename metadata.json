@@ -1,0 +1,7 @@
+{
+  "name": "হিসাব খাতা - সঙ্গসারের হিসাব",
+  "description": "A comprehensive personal finance application for tracking income, expenses, bills, and market prices with AI-powered insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
